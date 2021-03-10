@@ -1,7 +1,12 @@
 # USB Media Controller docs #  
 
-Code based on the Arduino IDE
-* Arduino Micro -  __ATMEGA32u4 microcontroller __
+Code based on the Arduino IDE 
+
+----
+* Arduino Micro  
+ __ ATMEGA32u4 microcontroller __ 
+----
+ 
 
 USB Media Controller using the  with the Arduino IDE. It is recognised as a USB Device in Windows. Visual feedback is achieved using a NeoPixel 24 RGB LED Ring. Easy to modify and add the functions you want.
 
