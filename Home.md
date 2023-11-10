@@ -3,7 +3,7 @@ ____                      ____
 ### 
 ____ _____ _____
 USB Media Controller using the Arduino IDE. It is recognized as a USB HID Device in Windows. 
-Visual feedback is achieved using a NeoPixel 24 RGB LED Ring. Easy to modify and add the functions you want.
+Visual feedback is achieved using a NeoPixel 24 RGB LED Ring. Easily modifiable or adding the functions you want .
  * Code based on the Arduino IDE and Arduino Micro 32U4 microcontroller.
 
  * It controls the VOLUME +/- knob, PLAY/PAUSE, and MUTE buttons. 
